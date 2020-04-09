@@ -1,1 +1,1 @@
-Welcome to the MIDI-Real-Time wiki!
+See https://nood24.github.io/MIDI-Real-Time/
